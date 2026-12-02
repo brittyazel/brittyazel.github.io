@@ -278,7 +278,9 @@ h2 { font-size: 1.75rem; letter-spacing: -0.02em; }
   .hero { padding: 48px 0 56px; }
   .hero-inner { grid-template-columns: 1fr; gap: 40px; }
   .hero-photo { order: -1; }
-  .hero-photo img { max-width: 240px; margin-left: 0; }
+  .hero-photo img { max-width: 300px; margin: 0 auto; }
+  .hero-text h1 { text-align: center; }
+  .actions { justify-content: center; }
   .section { padding: 56px 0; }
   .about-grid { grid-template-columns: 1fr; gap: 20px; }
 }
