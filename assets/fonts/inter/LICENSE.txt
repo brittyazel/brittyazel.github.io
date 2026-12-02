@@ -1,0 +1,6 @@
+Inter
+Copyright 2016-2023 The Inter Project Authors (https://github.com/rsms/inter)
+
+These files are Latin subsets of Inter, converted to WOFF.
+Inter is licensed under the SIL Open Font License, Version 1.1.
+Full license text: https://openfontlicense.org/open-font-license-official-text/
