@@ -271,7 +271,10 @@ h2 { font-size: 1.75rem; letter-spacing: -0.02em; }
   color: var(--muted);
   font-size: 0.9rem;
 }
-.site-footer p { margin: 0; }
+.site-footer p {
+  margin: 0 auto;
+  width: fit-content;
+}
 
 /* Responsive */
 @media (max-width: 860px) {
